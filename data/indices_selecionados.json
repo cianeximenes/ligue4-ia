@@ -1,0 +1,86 @@
+{
+    "semente": 42,
+    "base_do_indice": 0,
+    "posicoes": [
+        {
+            "posicao": 1,
+            "indice": 14592
+        },
+        {
+            "posicao": 2,
+            "indice": 3278
+        },
+        {
+            "posicao": 3,
+            "indice": 36048
+        },
+        {
+            "posicao": 4,
+            "indice": 32098
+        },
+        {
+            "posicao": 5,
+            "indice": 29256
+        },
+        {
+            "posicao": 6,
+            "indice": 18289
+        },
+        {
+            "posicao": 7,
+            "indice": 13434
+        },
+        {
+            "posicao": 8,
+            "indice": 11395
+        },
+        {
+            "posicao": 9,
+            "indice": 55302
+        },
+        {
+            "posicao": 10,
+            "indice": 4165
+        },
+        {
+            "posicao": 11,
+            "indice": 3905
+        },
+        {
+            "posicao": 12,
+            "indice": 12280
+        },
+        {
+            "posicao": 13,
+            "indice": 28657
+        },
+        {
+            "posicao": 14,
+            "indice": 30495
+        },
+        {
+            "posicao": 15,
+            "indice": 66237
+        },
+        {
+            "posicao": 16,
+            "indice": 3478
+        },
+        {
+            "posicao": 17,
+            "indice": 26062
+        },
+        {
+            "posicao": 18,
+            "indice": 54987
+        },
+        {
+            "posicao": 19,
+            "indice": 28893
+        },
+        {
+            "posicao": 20,
+            "indice": 58878
+        }
+    ]
+}
