@@ -1,0 +1,1335 @@
+{
+    "base_original": "UCI Connect-4",
+    "sha256_base": "063152e6eadbb424c7ef4645df76e493a43812edd9c992400983da4fa54f8cba",
+    "semente": 42,
+    "resumo": {
+        "total_comparacoes": 60,
+        "media_reducao_nos_percentual": 63.16,
+        "pontuacoes_iguais": 60,
+        "jogadas_iguais": 60,
+        "tempo_total_minimax": 194.56172,
+        "tempo_total_alphabeta": 35.600696
+    },
+    "resultados": [
+        {
+            "posicao": 1,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 1,
+                "pontuacao": 146,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.019282700013718568
+            },
+            "alphabeta": {
+                "coluna": 1,
+                "pontuacao": 146,
+                "nos_visitados": 30,
+                "cortes": 5,
+                "tempo_segundos": 0.009585100007825531
+            },
+            "reducao_nos_percentual": 46.43,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 2,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 6,
+                "pontuacao": 110,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.012661300002946518
+            },
+            "alphabeta": {
+                "coluna": 6,
+                "pontuacao": 110,
+                "nos_visitados": 40,
+                "cortes": 4,
+                "tempo_segundos": 0.010260199996992014
+            },
+            "reducao_nos_percentual": 28.57,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 3,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 0,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.013245199996163137
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 0,
+                "nos_visitados": 42,
+                "cortes": 5,
+                "tempo_segundos": 0.009469999989960343
+            },
+            "reducao_nos_percentual": 25.0,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 4,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 4,
+                "pontuacao": 24,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.011672500011627562
+            },
+            "alphabeta": {
+                "coluna": 4,
+                "pontuacao": 24,
+                "nos_visitados": 43,
+                "cortes": 3,
+                "tempo_segundos": 0.011045799998100847
+            },
+            "reducao_nos_percentual": 23.21,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 5,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 10,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.013917400006903335
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 10,
+                "nos_visitados": 44,
+                "cortes": 3,
+                "tempo_segundos": 0.009328400003141724
+            },
+            "reducao_nos_percentual": 21.43,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 6,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 5,
+                "pontuacao": 36,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.01281300000846386
+            },
+            "alphabeta": {
+                "coluna": 5,
+                "pontuacao": 36,
+                "nos_visitados": 32,
+                "cortes": 5,
+                "tempo_segundos": 0.008101999992504716
+            },
+            "reducao_nos_percentual": 42.86,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 7,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 26,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.01151719999324996
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 26,
+                "nos_visitados": 26,
+                "cortes": 5,
+                "tempo_segundos": 0.006923699998878874
+            },
+            "reducao_nos_percentual": 53.57,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 8,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 1,
+                "pontuacao": 0,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.013666999991983175
+            },
+            "alphabeta": {
+                "coluna": 1,
+                "pontuacao": 0,
+                "nos_visitados": 31,
+                "cortes": 5,
+                "tempo_segundos": 0.006483699995442294
+            },
+            "reducao_nos_percentual": 44.64,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 9,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 16,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.01453149999724701
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 16,
+                "nos_visitados": 38,
+                "cortes": 3,
+                "tempo_segundos": 0.007837899989681318
+            },
+            "reducao_nos_percentual": 32.14,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 10,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 4,
+                "pontuacao": 30,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.013043099999777041
+            },
+            "alphabeta": {
+                "coluna": 4,
+                "pontuacao": 30,
+                "nos_visitados": 36,
+                "cortes": 5,
+                "tempo_segundos": 0.009569500005454756
+            },
+            "reducao_nos_percentual": 35.71,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 11,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": -214,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.01339670000015758
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": -214,
+                "nos_visitados": 46,
+                "cortes": 3,
+                "tempo_segundos": 0.009724300005473197
+            },
+            "reducao_nos_percentual": 17.86,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 12,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 46,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.013739000001805834
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 46,
+                "nos_visitados": 39,
+                "cortes": 4,
+                "tempo_segundos": 0.010340599998016842
+            },
+            "reducao_nos_percentual": 30.36,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 13,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 5,
+                "pontuacao": 98,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.01243429999158252
+            },
+            "alphabeta": {
+                "coluna": 5,
+                "pontuacao": 98,
+                "nos_visitados": 49,
+                "cortes": 2,
+                "tempo_segundos": 0.01308469999639783
+            },
+            "reducao_nos_percentual": 12.5,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 14,
+            "resultado_original": "draw",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 5,
+                "pontuacao": -66,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.013745799995376728
+            },
+            "alphabeta": {
+                "coluna": 5,
+                "pontuacao": -66,
+                "nos_visitados": 46,
+                "cortes": 4,
+                "tempo_segundos": 0.011442699993494898
+            },
+            "reducao_nos_percentual": 17.86,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 15,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 16,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.01254979999794159
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 16,
+                "nos_visitados": 32,
+                "cortes": 5,
+                "tempo_segundos": 0.008608900010585785
+            },
+            "reducao_nos_percentual": 42.86,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 16,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 2,
+                "pontuacao": -22,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.014260900003137067
+            },
+            "alphabeta": {
+                "coluna": 2,
+                "pontuacao": -22,
+                "nos_visitados": 40,
+                "cortes": 4,
+                "tempo_segundos": 0.008598599990364164
+            },
+            "reducao_nos_percentual": 28.57,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 17,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 1,
+                "pontuacao": -16,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.01355810000677593
+            },
+            "alphabeta": {
+                "coluna": 1,
+                "pontuacao": -16,
+                "nos_visitados": 34,
+                "cortes": 5,
+                "tempo_segundos": 0.008918100007576868
+            },
+            "reducao_nos_percentual": 39.29,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 18,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 1,
+                "pontuacao": -6,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.0134952000080375
+            },
+            "alphabeta": {
+                "coluna": 1,
+                "pontuacao": -6,
+                "nos_visitados": 31,
+                "cortes": 5,
+                "tempo_segundos": 0.006901999993715435
+            },
+            "reducao_nos_percentual": 44.64,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 19,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 40,
+                "nos_visitados": 55,
+                "tempo_segundos": 0.014512200010358356
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 40,
+                "nos_visitados": 32,
+                "cortes": 4,
+                "tempo_segundos": 0.006471300002885982
+            },
+            "reducao_nos_percentual": 41.82,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 20,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 2,
+            "minimax": {
+                "coluna": 5,
+                "pontuacao": 4,
+                "nos_visitados": 56,
+                "tempo_segundos": 0.015384499987703748
+            },
+            "alphabeta": {
+                "coluna": 5,
+                "pontuacao": 4,
+                "nos_visitados": 44,
+                "cortes": 4,
+                "tempo_segundos": 0.014668100004200824
+            },
+            "reducao_nos_percentual": 21.43,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 1,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 5,
+                "pontuacao": 136,
+                "nos_visitados": 2673,
+                "tempo_segundos": 1.0541401999944355
+            },
+            "alphabeta": {
+                "coluna": 5,
+                "pontuacao": 136,
+                "nos_visitados": 898,
+                "cortes": 149,
+                "tempo_segundos": 0.38939640000171494
+            },
+            "reducao_nos_percentual": 66.4,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 2,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 1,
+                "pontuacao": 30,
+                "nos_visitados": 2690,
+                "tempo_segundos": 1.1465791999944486
+            },
+            "alphabeta": {
+                "coluna": 1,
+                "pontuacao": 30,
+                "nos_visitados": 802,
+                "cortes": 140,
+                "tempo_segundos": 0.4850684999983059
+            },
+            "reducao_nos_percentual": 70.19,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 3,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 5,
+                "pontuacao": 8,
+                "nos_visitados": 2800,
+                "tempo_segundos": 1.52369160001399
+            },
+            "alphabeta": {
+                "coluna": 5,
+                "pontuacao": 8,
+                "nos_visitados": 610,
+                "cortes": 127,
+                "tempo_segundos": 0.3202134000021033
+            },
+            "reducao_nos_percentual": 78.21,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 4,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 4,
+                "pontuacao": 34,
+                "nos_visitados": 2714,
+                "tempo_segundos": 1.3324733000044944
+            },
+            "alphabeta": {
+                "coluna": 4,
+                "pontuacao": 34,
+                "nos_visitados": 876,
+                "cortes": 133,
+                "tempo_segundos": 0.387001600000076
+            },
+            "reducao_nos_percentual": 67.72,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 5,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 2,
+                "pontuacao": 82,
+                "nos_visitados": 2715,
+                "tempo_segundos": 1.3763741000002483
+            },
+            "alphabeta": {
+                "coluna": 2,
+                "pontuacao": 82,
+                "nos_visitados": 764,
+                "cortes": 118,
+                "tempo_segundos": 0.34674039999663364
+            },
+            "reducao_nos_percentual": 71.86,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 6,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 4,
+                "pontuacao": 46,
+                "nos_visitados": 2714,
+                "tempo_segundos": 1.2782596000033664
+            },
+            "alphabeta": {
+                "coluna": 4,
+                "pontuacao": 46,
+                "nos_visitados": 917,
+                "cortes": 169,
+                "tempo_segundos": 0.43514119999599643
+            },
+            "reducao_nos_percentual": 66.21,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 7,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 38,
+                "nos_visitados": 2798,
+                "tempo_segundos": 1.4624784000043292
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 38,
+                "nos_visitados": 636,
+                "cortes": 103,
+                "tempo_segundos": 0.3103957999992417
+            },
+            "reducao_nos_percentual": 77.27,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 8,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 6,
+                "nos_visitados": 2799,
+                "tempo_segundos": 1.3920384000084596
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 6,
+                "nos_visitados": 507,
+                "cortes": 107,
+                "tempo_segundos": 0.24703600000066217
+            },
+            "reducao_nos_percentual": 81.89,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 9,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 1,
+                "pontuacao": 10,
+                "nos_visitados": 2774,
+                "tempo_segundos": 1.319574699999066
+            },
+            "alphabeta": {
+                "coluna": 1,
+                "pontuacao": 10,
+                "nos_visitados": 753,
+                "cortes": 119,
+                "tempo_segundos": 0.3248133000015514
+            },
+            "reducao_nos_percentual": 72.86,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 10,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 0,
+                "pontuacao": 104,
+                "nos_visitados": 2654,
+                "tempo_segundos": 1.270876100010355
+            },
+            "alphabeta": {
+                "coluna": 0,
+                "pontuacao": 104,
+                "nos_visitados": 251,
+                "cortes": 68,
+                "tempo_segundos": 0.11744739999994636
+            },
+            "reducao_nos_percentual": 90.54,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 11,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 1,
+                "pontuacao": -220,
+                "nos_visitados": 2610,
+                "tempo_segundos": 1.1888322000013432
+            },
+            "alphabeta": {
+                "coluna": 1,
+                "pontuacao": -220,
+                "nos_visitados": 713,
+                "cortes": 134,
+                "tempo_segundos": 0.31027659999381285
+            },
+            "reducao_nos_percentual": 72.68,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 12,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 46,
+                "nos_visitados": 2757,
+                "tempo_segundos": 1.4977337999880547
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 46,
+                "nos_visitados": 755,
+                "cortes": 122,
+                "tempo_segundos": 0.3312561999919126
+            },
+            "reducao_nos_percentual": 72.62,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 13,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 4,
+                "pontuacao": 38,
+                "nos_visitados": 2799,
+                "tempo_segundos": 1.4637597999972058
+            },
+            "alphabeta": {
+                "coluna": 4,
+                "pontuacao": 38,
+                "nos_visitados": 966,
+                "cortes": 175,
+                "tempo_segundos": 0.4289579999895068
+            },
+            "reducao_nos_percentual": 65.49,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 14,
+            "resultado_original": "draw",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 5,
+                "pontuacao": -102,
+                "nos_visitados": 2689,
+                "tempo_segundos": 1.2390156000037678
+            },
+            "alphabeta": {
+                "coluna": 5,
+                "pontuacao": -102,
+                "nos_visitados": 947,
+                "cortes": 134,
+                "tempo_segundos": 0.43484270000772085
+            },
+            "reducao_nos_percentual": 64.78,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 15,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 4,
+                "pontuacao": 4,
+                "nos_visitados": 2748,
+                "tempo_segundos": 1.281143800006248
+            },
+            "alphabeta": {
+                "coluna": 4,
+                "pontuacao": 4,
+                "nos_visitados": 988,
+                "cortes": 156,
+                "tempo_segundos": 0.4372525999933714
+            },
+            "reducao_nos_percentual": 64.05,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 16,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 2,
+                "pontuacao": 4,
+                "nos_visitados": 2714,
+                "tempo_segundos": 1.3135368000075687
+            },
+            "alphabeta": {
+                "coluna": 2,
+                "pontuacao": 4,
+                "nos_visitados": 316,
+                "cortes": 73,
+                "tempo_segundos": 0.13451469999563415
+            },
+            "reducao_nos_percentual": 88.36,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 17,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": -90,
+                "nos_visitados": 2799,
+                "tempo_segundos": 1.333834700009902
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": -90,
+                "nos_visitados": 672,
+                "cortes": 113,
+                "tempo_segundos": 0.3111646000033943
+            },
+            "reducao_nos_percentual": 75.99,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 18,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 5,
+                "pontuacao": -6,
+                "nos_visitados": 2799,
+                "tempo_segundos": 1.286614600001485
+            },
+            "alphabeta": {
+                "coluna": 5,
+                "pontuacao": -6,
+                "nos_visitados": 613,
+                "cortes": 113,
+                "tempo_segundos": 0.2765566000016406
+            },
+            "reducao_nos_percentual": 78.1,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 19,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 14,
+                "nos_visitados": 2498,
+                "tempo_segundos": 1.18297039999743
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 14,
+                "nos_visitados": 504,
+                "cortes": 115,
+                "tempo_segundos": 0.22477349999826401
+            },
+            "reducao_nos_percentual": 79.82,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 20,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 4,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 10,
+                "nos_visitados": 2774,
+                "tempo_segundos": 1.286992499997723
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 10,
+                "nos_visitados": 850,
+                "cortes": 138,
+                "tempo_segundos": 0.3825970000034431
+            },
+            "reducao_nos_percentual": 69.36,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 1,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 2,
+                "pontuacao": 272,
+                "nos_visitados": 18565,
+                "tempo_segundos": 8.949336999998195
+            },
+            "alphabeta": {
+                "coluna": 2,
+                "pontuacao": 272,
+                "nos_visitados": 4225,
+                "cortes": 584,
+                "tempo_segundos": 2.1480480000027455
+            },
+            "reducao_nos_percentual": 77.24,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 2,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 1,
+                "pontuacao": 140,
+                "nos_visitados": 18519,
+                "tempo_segundos": 8.80168349998712
+            },
+            "alphabeta": {
+                "coluna": 1,
+                "pontuacao": 140,
+                "nos_visitados": 3464,
+                "cortes": 537,
+                "tempo_segundos": 1.7068127999955323
+            },
+            "reducao_nos_percentual": 81.29,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 3,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 5,
+                "pontuacao": 46,
+                "nos_visitados": 19184,
+                "tempo_segundos": 9.430735800007824
+            },
+            "alphabeta": {
+                "coluna": 5,
+                "pontuacao": 46,
+                "nos_visitados": 3944,
+                "cortes": 582,
+                "tempo_segundos": 2.125653200011584
+            },
+            "reducao_nos_percentual": 79.44,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 4,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 140,
+                "nos_visitados": 18871,
+                "tempo_segundos": 9.123171100000036
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 140,
+                "nos_visitados": 2737,
+                "cortes": 427,
+                "tempo_segundos": 1.2515115999995032
+            },
+            "reducao_nos_percentual": 85.5,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 5,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 2,
+                "pontuacao": 134,
+                "nos_visitados": 18510,
+                "tempo_segundos": 8.872161200008122
+            },
+            "alphabeta": {
+                "coluna": 2,
+                "pontuacao": 134,
+                "nos_visitados": 3514,
+                "cortes": 499,
+                "tempo_segundos": 1.6389454000018304
+            },
+            "reducao_nos_percentual": 81.02,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 6,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 4,
+                "pontuacao": 156,
+                "nos_visitados": 18871,
+                "tempo_segundos": 9.042613300000085
+            },
+            "alphabeta": {
+                "coluna": 4,
+                "pontuacao": 156,
+                "nos_visitados": 3986,
+                "cortes": 597,
+                "tempo_segundos": 1.871851499992772
+            },
+            "reducao_nos_percentual": 78.88,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 7,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 162,
+                "nos_visitados": 19543,
+                "tempo_segundos": 9.497935099992901
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 162,
+                "nos_visitados": 2168,
+                "cortes": 374,
+                "tempo_segundos": 1.100613800008432
+            },
+            "reducao_nos_percentual": 88.91,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 8,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 46,
+                "nos_visitados": 19323,
+                "tempo_segundos": 6.213543500009109
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 46,
+                "nos_visitados": 2497,
+                "cortes": 391,
+                "tempo_segundos": 0.6393224000057671
+            },
+            "reducao_nos_percentual": 87.08,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 9,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 2,
+                "pontuacao": 126,
+                "nos_visitados": 19189,
+                "tempo_segundos": 5.330284299998311
+            },
+            "alphabeta": {
+                "coluna": 2,
+                "pontuacao": 126,
+                "nos_visitados": 2651,
+                "cortes": 433,
+                "tempo_segundos": 0.72714210000413
+            },
+            "reducao_nos_percentual": 86.18,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 10,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 0,
+                "pontuacao": 194,
+                "nos_visitados": 18169,
+                "tempo_segundos": 5.013956800001324
+            },
+            "alphabeta": {
+                "coluna": 0,
+                "pontuacao": 194,
+                "nos_visitados": 1017,
+                "cortes": 148,
+                "tempo_segundos": 0.2976111000025412
+            },
+            "reducao_nos_percentual": 94.4,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 11,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": -34,
+                "nos_visitados": 16752,
+                "tempo_segundos": 4.667262100003427
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": -34,
+                "nos_visitados": 3257,
+                "cortes": 613,
+                "tempo_segundos": 0.8850972000072943
+            },
+            "reducao_nos_percentual": 80.56,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 12,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 170,
+                "nos_visitados": 19244,
+                "tempo_segundos": 9.736066800003755
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 170,
+                "nos_visitados": 5060,
+                "cortes": 737,
+                "tempo_segundos": 2.6481308999937028
+            },
+            "reducao_nos_percentual": 73.71,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 13,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 4,
+                "pontuacao": 158,
+                "nos_visitados": 19154,
+                "tempo_segundos": 9.72228040000482
+            },
+            "alphabeta": {
+                "coluna": 4,
+                "pontuacao": 158,
+                "nos_visitados": 4592,
+                "cortes": 716,
+                "tempo_segundos": 2.2714764999982435
+            },
+            "reducao_nos_percentual": 76.03,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 14,
+            "resultado_original": "draw",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 5,
+                "pontuacao": 130,
+                "nos_visitados": 18271,
+                "tempo_segundos": 9.123589399998309
+            },
+            "alphabeta": {
+                "coluna": 5,
+                "pontuacao": 130,
+                "nos_visitados": 3433,
+                "cortes": 532,
+                "tempo_segundos": 1.5686406000022544
+            },
+            "reducao_nos_percentual": 81.21,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 15,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 4,
+                "pontuacao": 50,
+                "nos_visitados": 18773,
+                "tempo_segundos": 9.072535300001618
+            },
+            "alphabeta": {
+                "coluna": 4,
+                "pontuacao": 50,
+                "nos_visitados": 4013,
+                "cortes": 629,
+                "tempo_segundos": 1.8776427000120748
+            },
+            "reducao_nos_percentual": 78.62,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 16,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 2,
+                "pontuacao": 30,
+                "nos_visitados": 18633,
+                "tempo_segundos": 9.156235300004482
+            },
+            "alphabeta": {
+                "coluna": 2,
+                "pontuacao": 30,
+                "nos_visitados": 1522,
+                "cortes": 187,
+                "tempo_segundos": 0.7338328999903752
+            },
+            "reducao_nos_percentual": 91.83,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 17,
+            "resultado_original": "win",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 66,
+                "nos_visitados": 18720,
+                "tempo_segundos": 9.5043955000001
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 66,
+                "nos_visitados": 3153,
+                "cortes": 604,
+                "tempo_segundos": 1.6085591000010027
+            },
+            "reducao_nos_percentual": 83.16,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 18,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 5,
+                "pontuacao": 34,
+                "nos_visitados": 19323,
+                "tempo_segundos": 9.446474399999715
+            },
+            "alphabeta": {
+                "coluna": 5,
+                "pontuacao": 34,
+                "nos_visitados": 2946,
+                "cortes": 447,
+                "tempo_segundos": 1.4131218999973498
+            },
+            "reducao_nos_percentual": 84.75,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 19,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 140,
+                "nos_visitados": 16477,
+                "tempo_segundos": 8.22837480000453
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 140,
+                "nos_visitados": 1295,
+                "cortes": 286,
+                "tempo_segundos": 0.6174726000026567
+            },
+            "reducao_nos_percentual": 92.14,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        },
+        {
+            "posicao": 20,
+            "resultado_original": "loss",
+            "proximo_jogador": 1,
+            "profundidade": 5,
+            "minimax": {
+                "coluna": 3,
+                "pontuacao": 40,
+                "nos_visitados": 18771,
+                "tempo_segundos": 9.124737499994808
+            },
+            "alphabeta": {
+                "coluna": 3,
+                "pontuacao": 40,
+                "nos_visitados": 3323,
+                "cortes": 613,
+                "tempo_segundos": 1.6463973999925656
+            },
+            "reducao_nos_percentual": 82.3,
+            "mesma_pontuacao": true,
+            "mesma_jogada": true
+        }
+    ]
+}
