@@ -1,3 +1,4 @@
 
 streamlit>=1.40,<2
 pytest>=8,<10
+matplotlib>=3.9,<4

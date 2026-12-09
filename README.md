@@ -85,7 +85,7 @@ python -m experiments.jogar_aleatorio      # 40 partidas do alfa-beta (prof. 4) 
 python -m experiments.gerar_grafico       # gera report/tabelas.md e report/figuras/
 ```
 
-Saídas em `data/`: `posicoes_selecionadas.json`, `indices_selecionados.json`, `resultados_comparacao.json` e `resultados_partidas.json`; os gráficos e tabelas vão para `report/`. A contagem de nós e as jogadas das partidas são determinísticas (reproduzidas em Windows e em Linux); os tempos variam conforme a máquina. Resultados e análise estão em [`report/RELATORIO.md`](report/RELATORIO.md).
+Saídas em `data/`: `posicoes_selecionadas.json`, `indices_selecionados.json`, `resultados_comparacao.json` e `resultados_partidas.json`; os gráficos e tabelas vão para `report/`. A contagem de nós e as jogadas das partidas são determinísticas (reproduzidas em Windows e em Linux); os tempos variam conforme a máquina. Resultados e análise estão em [`report/relatorio_ia.pdf`](report/relatorio_ia.pdf).
 
 ## Estrutura
 
